@@ -1,0 +1,7 @@
+{
+  "extends": "@zaptoastjs/typescript/tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./build"
+  },
+  "include": ["src", "index.ts"]
+}
