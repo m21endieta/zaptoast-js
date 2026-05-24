@@ -1,0 +1,9 @@
+{
+  "name": "@zaptoastjs/typescript",
+  "version": "0.0.0",
+  "description": "Shared Typescript config for zaptoastjs",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
