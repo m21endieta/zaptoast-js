@@ -1,9 +1,19 @@
 {
   "private": true,
   "packageManager": "pnpm@10.30.2",
+  "type": "module",
+  "scripts": {
+    "build": "turbo build --cache-dir=\"turbo-build\"",
+    "lint": "turbo lint --cache-dir=\"turbo-lint\"",
+    "test": "turbo test --concurrency=100% --cache-dir=\"turbo-test\"",
+    "prepare": "husky"
+  },
   "devDependencies": {
     "turbo": "^2.8.10",
     "husky": "^9.1.7",
-    "lint-staged": "^16.2.7"
+    "lint-staged": "^17.0.5",
+    "eslint": "^9.39.0",
+    "prettier": ">=3",
+    "@zaptoastjs/eslint-config": "workspace:*"
   }
 }
