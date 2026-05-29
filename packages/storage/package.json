@@ -2,10 +2,13 @@
   "name": "@zaptoastjs/storage",
   "version": "0.0.0",
   "main": "build/index.js",
+  "type": "module",
   "description": "Share storage logic",
   "license": "MIT",
   "scripts": {
-    "build": "tsc"
+    "build": "tsc -b",
+    "format": "pnpm prettier --write .",
+    "lint": "pnpm eslint --fix ."
   },
   "devDependencies": {
     "@zaptoastjs/eslint-config": "workspace:*",

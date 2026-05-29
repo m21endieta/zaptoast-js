@@ -11,8 +11,7 @@ const inMemoryStorage = <T>(): StorageFunction<T> => {
   const write: StorageWriteFunction<T> = ({ key, value }) =>
     (storage[key] = value);
 
-  const list: StorageListFunction<T> = () =>
-    Object.keys(storage).map((key: string) => storage[key]) as T[];
+  const list: StorageListFunction<T> = () => Object.values(storage);
 
   const remove: StorageRemoveFunction = (key: string) => delete storage[key];
 

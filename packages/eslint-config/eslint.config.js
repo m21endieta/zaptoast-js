@@ -4,6 +4,7 @@ import prettierConfig from "eslint-config-prettier";
 import tseslint from "typescript-eslint";
 
 const config = [
+  { ignores: ["**/*.cjs"] },
   eslint.configs.recommended,
   ...tseslint.configs.recommended,
   {

@@ -3,8 +3,5 @@
   "version": "0.0.0",
   "main": "index.cjs",
   "description": "Shared Prettier config for zaptoastjs",
-  "license": "MIT",
-  "peerDependencies": {
-    "prettier": ">=3"
-  }
+  "license": "MIT"
 }
