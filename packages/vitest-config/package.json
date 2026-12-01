@@ -1,0 +1,19 @@
+{
+  "name": "@zaptoastjs/vitest-config",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "index.ts",
+  "exports": {
+    ".": "./index.ts",
+    "./react": "./react.ts"
+  },
+  "description": "Shared Vitest config for zaptoastjs",
+  "license": "MIT",
+  "peerDependencies": {
+    "vitest": "^5.1.2"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2",
+    "vitest-mock-extended": "6.0.1"
+  }
+}

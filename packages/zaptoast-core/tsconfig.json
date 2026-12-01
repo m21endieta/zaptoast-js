@@ -1,0 +1,8 @@
+{
+  "extends": "@zaptoastjs/typescript/tsconfig.node.json",
+  "compilerOptions": {
+    "outDir": "./build"
+  },
+  "include": ["src", "index.ts"],
+  "exclude": ["**/*.test.ts", "**/*.spec.ts"]
+}

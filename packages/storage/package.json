@@ -8,11 +8,14 @@
   "scripts": {
     "build": "tsc -b",
     "format": "prettier --write .",
-    "lint": "oxlint --fix"
+    "lint": "oxlint --fix",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "devDependencies": {
     "@zaptoastjs/oxlint-config": "workspace:*",
     "@zaptoastjs/prettier-config": "workspace:*",
-    "@zaptoastjs/typescript": "workspace:*"
+    "@zaptoastjs/typescript": "workspace:*",
+    "@zaptoastjs/vitest-config": "workspace:*"
   }
 }
