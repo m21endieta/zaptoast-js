@@ -1,0 +1,14 @@
+{
+  "name": "@zaptoastjs/oxlint-config",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "description": "Shared Oxlint config for zaptoastjs",
+  "license": "MIT",
+  "devDependencies": {
+    "oxlint": "^1.96.0"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "extends": "@zaptoastjs/typescript/tsconfig.base.json",
+  "extends": "@zaptoastjs/typescript/tsconfig.node.json",
   "compilerOptions": {
     "outDir": "./build"
   },
