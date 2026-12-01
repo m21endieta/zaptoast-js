@@ -11,9 +11,6 @@
   "devDependencies": {
     "turbo": "^2.8.10",
     "husky": "^9.1.7",
-    "lint-staged": "^17.0.5",
-    "eslint": "^9.39.0",
-    "prettier": ">=3",
-    "@zaptoastjs/eslint-config": "workspace:*"
+    "lint-staged": "^17.0.5"
   }
 }

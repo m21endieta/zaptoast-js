@@ -1,7 +1,11 @@
 {
   "name": "@zaptoastjs/prettier-config",
   "version": "0.0.0",
-  "main": "index.cjs",
+  "main": "index.json",
+  "exports": "./index.json",
   "description": "Shared Prettier config for zaptoastjs",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "prettier": "^3.8.3"
+  }
 }

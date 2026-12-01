@@ -7,11 +7,11 @@
   "license": "MIT",
   "scripts": {
     "build": "tsc -b",
-    "format": "pnpm prettier --write .",
-    "lint": "pnpm eslint --fix ."
+    "format": "prettier --write .",
+    "lint": "oxlint --fix"
   },
   "devDependencies": {
-    "@zaptoastjs/eslint-config": "workspace:*",
+    "@zaptoastjs/oxlint-config": "workspace:*",
     "@zaptoastjs/prettier-config": "workspace:*",
     "@zaptoastjs/typescript": "workspace:*"
   }

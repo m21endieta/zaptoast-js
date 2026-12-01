@@ -3,13 +3,12 @@ import type {
   StorageListFunction,
   StorageRemoveFunction,
   StorageWriteFunction,
-} from "./storageClient";
+} from "./storageClient.js";
 
 const inMemoryStorage = <T>(): StorageFunction<T> => {
   const storage: Record<string, T> = {};
 
-  const write: StorageWriteFunction<T> = ({ key, value }) =>
-    (storage[key] = value);
+  const write: StorageWriteFunction<T> = ({ key, value }) => (storage[key] = value);
 
   const list: StorageListFunction<T> = () => Object.values(storage);
 

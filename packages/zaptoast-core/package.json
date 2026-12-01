@@ -2,13 +2,23 @@
   "name": "@m21endi/zaptoast-core",
   "version": "0.0.1",
   "description": "This is the core",
+  "type": "module",
   "main": "index.js",
   "scripts": {
+    "format": "prettier --write .",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/m21endieta/zaptoast-js.git"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "@zaptoastjs/oxlint-config": "workspace:*",
+    "@zaptoastjs/prettier-config": "workspace:*",
+    "oxlint": "^1.96.0",
+    "prettier": "^3.8.3"
+  }
 }
