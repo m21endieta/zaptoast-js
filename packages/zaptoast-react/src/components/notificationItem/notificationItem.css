@@ -1,0 +1,122 @@
+.notification {
+  --notification-accent: #2563eb;
+  --notification-background: #ffffff;
+  --notification-color: #0f172a;
+  --notification-muted: #64748b;
+  --notification-border: rgba(15, 23, 42, 0.1);
+
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: min(420px, calc(100vw - 32px));
+  padding: 14px 44px 14px 16px;
+  border: 1px solid var(--notification-border);
+  border-left: 4px solid var(--notification-accent);
+  border-radius: 12px;
+  background: var(--notification-background);
+  color: var(--notification-color);
+  box-shadow:
+    0 12px 32px rgba(15, 23, 42, 0.16),
+    0 2px 6px rgba(15, 23, 42, 0.08);
+  font:
+    14px/1.5 system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  animation: notification-in 180ms ease-out;
+}
+
+.notification--info {
+  --notification-accent: #2563eb;
+}
+
+.notification--success {
+  --notification-accent: #16a34a;
+}
+
+.notification--error {
+  --notification-accent: #dc2626;
+}
+
+.notification__content {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.notification__content > :first-child {
+  margin-top: 0;
+}
+
+.notification__content > :last-child {
+  margin-bottom: 0;
+}
+
+.notification__content a {
+  color: inherit;
+  font-weight: 600;
+}
+
+.notification__close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--notification-muted);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease,
+    color 120ms ease;
+}
+
+.notification__close:hover {
+  background: rgba(15, 23, 42, 0.08);
+  color: var(--notification-color);
+}
+
+.notification__close:focus-visible {
+  outline: 2px solid var(--notification-accent);
+  outline-offset: 2px;
+}
+
+@keyframes notification-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .notification {
+    --notification-background: #1e293b;
+    --notification-color: #f8fafc;
+    --notification-muted: #94a3b8;
+    --notification-border: rgba(248, 250, 252, 0.12);
+  }
+
+  .notification__close:hover {
+    background: rgba(248, 250, 252, 0.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notification {
+    animation: none;
+  }
+}

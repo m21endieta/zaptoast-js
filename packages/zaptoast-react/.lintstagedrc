@@ -1,0 +1,4 @@
+{
+  "**/*.{js,jsx,ts,tsx}": ["oxlint --fix"],
+  "**/*.{json,md,css,html}": ["prettier --write"]
+}

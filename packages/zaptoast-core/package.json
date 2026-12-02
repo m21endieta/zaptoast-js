@@ -17,7 +17,6 @@
     "type": "git",
     "url": "https://github.com/m21endieta/zaptoast-js.git"
   },
-  "private": true,
   "devDependencies": {
     "@zaptoastjs/oxlint-config": "workspace:*",
     "@zaptoastjs/prettier-config": "workspace:*",
