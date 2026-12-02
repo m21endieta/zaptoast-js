@@ -1,0 +1,51 @@
+{
+  "name": "zaptoast-react",
+  "version": "0.0.0",
+  "type": "module",
+  "description": "React UI for zaptoastjs",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json",
+    "check-types": "tsc --noEmit",
+    "format": "prettier --write .",
+    "lint": "oxlint --fix",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@zaptoastjs/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.13",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "@zaptoastjs/oxlint-config": "workspace:*",
+    "@zaptoastjs/prettier-config": "workspace:*",
+    "@zaptoastjs/typescript": "workspace:*",
+    "@zaptoastjs/vitest-config": "workspace:*",
+    "jsdom": "^31.0.1",
+    "vite": "^8.4.0",
+    "dompurify": "^3.5.0"
+  },
+  "peerDependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

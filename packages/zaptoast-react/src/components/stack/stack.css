@@ -1,0 +1,56 @@
+.stack {
+  position: fixed;
+  z-index: 1000;
+  display: flex;
+  padding: 16px;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.stack > * {
+  pointer-events: auto;
+}
+
+.stack--top-left,
+.stack--top-center,
+.stack--top-right {
+  flex-direction: column;
+}
+
+.stack--bottom-left,
+.stack--bottom-center,
+.stack--bottom-right {
+  flex-direction: column-reverse;
+}
+
+.stack--top-left {
+  top: 0;
+  left: 0;
+}
+
+.stack--top-center {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.stack--top-right {
+  top: 0;
+  right: 0;
+}
+
+.stack--bottom-left {
+  bottom: 0;
+  left: 0;
+}
+
+.stack--bottom-center {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.stack--bottom-right {
+  bottom: 0;
+  right: 0;
+}
