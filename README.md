@@ -9,7 +9,7 @@ with level-based styling, sanitized HTML content, a close button, and optional
 auto-dismiss.
 
 This repository is a pnpm + Turborepo monorepo containing the core, storage, and
-React UI packages.
+React UI packages, plus a playground app for trying the React package by hand.
 
 ## Packages
 
@@ -151,6 +151,21 @@ store. When `hasTimeout` is enabled, notifications are also removed once
 - Content is sanitized with DOMPurify. Supported tags include links, emphasis,
   paragraphs, lists, and inline code.
 
+## Playground
+
+`apps/playground` is a small Vite + React app for exercising `zaptoast-react` by
+hand. Build the packages once (and again after changing them), then start the
+dev server:
+
+```bash
+pnpm build
+pnpm --filter zaptoast-playground dev
+```
+
+Open <http://localhost:5173> to create info, success, and error notifications,
+switch between all six positions, and test auto-dismiss, rich HTML content, and
+manual dismissal.
+
 ## Future upgrades
 
 - **Vue support**: add a `zaptoast-vue` package with a composable and a
@@ -185,6 +200,8 @@ pnpm --filter zaptoast-react build
 ## Project structure
 
 ```text
+apps/
+  playground/       Vite + React app for manual testing
 packages/
   storage/          Shared storage contract and in-memory adapter
   zaptoast-core/    Domain commands, projections, and bootstrap
